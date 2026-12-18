@@ -4,9 +4,9 @@
 
 <br />
 
-[![Download the latest APK](https://img.shields.io/badge/Download-Latest_APK-0E8F6B?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
+[![Download the latest APK](https://img.shields.io/badge/Download-Latest_APK-0E8F6B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/0204suhaib/monitact/releases/latest)
 &nbsp;
-[![Latest version](https://img.shields.io/github/v/release/0204suhaib/monitact?style=for-the-badge&label=Version&color=08543F)](../../releases/latest)
+[![Latest version](https://img.shields.io/github/v/release/0204suhaib/monitact?style=for-the-badge&label=Version&color=08543F)](https://github.com/0204suhaib/monitact/releases/latest)
 &nbsp;
 [![Android 8.0 and newer](https://img.shields.io/badge/Android-8.0%2B-3B4A44?style=for-the-badge)](#install)
 
@@ -81,7 +81,7 @@ No account &nbsp;·&nbsp; No server &nbsp;·&nbsp; No ads &nbsp;·&nbsp; No trac
 
 ## Install
 
-1. On your phone, open the [latest release](../../releases/latest) and download the `Monitact-<version>.apk` file under **Assets**.
+1. On your phone, open the [latest release](https://github.com/0204suhaib/monitact/releases/latest) and download the `Monitact-<version>.apk` file under **Assets**.
 2. Open it. The first time, Android asks you to allow installs from your browser or file manager. Allow it, then tap **Install**.
 3. Open Monitact and add your first account.
 
@@ -184,7 +184,7 @@ uses your camera app.
 
 ## Feedback and security
 
-- Found a bug or have an idea? [Open an issue](../../issues/new).
+- Found a bug or have an idea? [Open an issue](https://github.com/0204suhaib/monitact/issues/new).
 - Found a security problem? Please report it privately. See [SECURITY.md](SECURITY.md).
 
 <div align="center">
