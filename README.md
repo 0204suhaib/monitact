@@ -150,7 +150,7 @@ balance, account or transaction:
 | Service | When | What is sent |
 |---|---|---|
 | GitHub | Once a day when you open the app, or when you tap **Check for updates** | A standard request for this page's latest release |
-| Discord (a private channel only the developer reads) | Only when you tap **Send** in **Send feedback** | What you typed and any screenshots you add, plus the app version, Android version and phone model |
+| The feedback service (on Cloudflare), which passes it to a private Discord channel only the developer reads | Only when you tap **Send** in **Send feedback** | What you typed and any screenshots you add, the feedback name you pick the first time, a device code (a one-way scramble of the phone's Android ID, so repeat reports can be matched but the ID can't be recovered), plus the app version, Android version and phone model |
 | Yahoo Finance | You hold or look up an investment | The ticker symbol (for example `MSFT`) and dates |
 | Frankfurter (European Central Bank rates) | A payment is in another currency | The two currency codes and the date |
 | Financial Modeling Prep | Showing the logo of a share you hold | The ticker symbol |
