@@ -21,7 +21,7 @@ No account &nbsp;·&nbsp; No server &nbsp;·&nbsp; No ads &nbsp;·&nbsp; No trac
 
 > [!NOTE]
 > **Monitact is in beta.** It's used every day, but things still change between versions. Make a
-> backup (**More → Backup & restore**) before a big update, and keep the file somewhere safe.
+> backup (**More → Settings → Backup & restore**) before a big update, and keep the file somewhere safe.
 
 ## A closer look
 
@@ -91,7 +91,7 @@ Needs **Android 8.0 or newer**.
 
 Monitact checks this page **once a day when you open it**. When a new version is out, it offers it
 straight away with **Update now** or **Later**; choose Later and it asks again the next time you open
-the app. You can also check yourself from **More → Check for updates**, or download the new `.apk`
+the app. You can also check yourself from **More → Settings → Check for updates**, or download the new `.apk`
 from here and install it over the old one. Your data stays either way.
 
 > [!IMPORTANT]
@@ -150,6 +150,7 @@ balance, account or transaction:
 | Service | When | What is sent |
 |---|---|---|
 | GitHub | Once a day when you open the app, or when you tap **Check for updates** | A standard request for this page's latest release |
+| Discord (a private channel only the developer reads) | Only when you tap **Send** in **Send feedback** | What you typed and any screenshots you add, plus the app version, Android version and phone model |
 | Yahoo Finance | You hold or look up an investment | The ticker symbol (for example `MSFT`) and dates |
 | Frankfurter (European Central Bank rates) | A payment is in another currency | The two currency codes and the date |
 | Financial Modeling Prep | Showing the logo of a share you hold | The ticker symbol |
@@ -184,7 +185,7 @@ uses your camera app.
 
 ## Feedback and security
 
-- Found a bug or have an idea? [Open an issue](https://github.com/0204suhaib/monitact/issues/new).
+- Found a bug or have an idea? Tap **More → Send feedback** in the app, or [open an issue](https://github.com/0204suhaib/monitact/issues/new).
 - Found a security problem? Please report it privately. See [SECURITY.md](SECURITY.md).
 
 <div align="center">
