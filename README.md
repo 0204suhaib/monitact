@@ -168,6 +168,7 @@ balance, account or transaction:
 |---|---|
 | Notifications | Budget and review alerts, new merchants found in bank messages, and update progress. |
 | Notification access *(optional, turned on in Android settings)* | Reads bank alerts from the apps you pick, to add transactions automatically. Nothing else is read. |
+| SMS *(optional, only if you name your bank senders)* | Lists who your texts are from, so you can pick your bank's sender name. It never reads what a text says, and the list never leaves your phone. |
 | Contacts *(optional)* | Shows contact photos for the people you split bills with. |
 | Biometrics | App lock with your fingerprint or face. |
 | Internet | The services listed above. |
@@ -178,7 +179,7 @@ Android's app info also lists a few permissions that come with standard Android 
 never need your approval: starting after a restart, short background jobs and keeping the phone
 awake while one finishes (for example, adding a transaction from a bank alert).
 
-Monitact doesn't ask for your location, camera, microphone or SMS. To photograph a receipt, it
+Monitact doesn't ask for your location, camera or microphone. To photograph a receipt, it
 uses your camera app.
 
 </details>
