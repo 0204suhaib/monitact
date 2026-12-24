@@ -11,7 +11,7 @@ Only the maintainer can see the report.
 
 Please include:
 
-- the Monitact version (More → Check for updates shows it);
+- the Monitact version (More → Settings → What's new shows it);
 - your Android version and phone model;
 - what you did, what happened, and what an attacker could gain;
 - steps or a proof of concept, if you have one.
@@ -37,7 +37,11 @@ hands, and issues in the third-party services listed in the README.
 ## How Monitact protects data
 
 - No Monitact server or account. Data lives in the app's private storage on the phone.
-- Android cloud backup is switched off for Monitact's data. Moving phones uses Monitact's own encrypted
+- That data is encrypted there: the database with SQLCipher (AES-256), and receipts, photos and logos
+  with AES-256-GCM. The key is made on the phone and held by the Android Keystore, so a copy of the
+  files can't be read anywhere else. App settings, such as layout and allowed sender names, sit
+  beside it in the same private storage without this extra layer.
+- Android's cloud backup and phone-to-phone copy are switched off for Monitact's data. Moving phones uses Monitact's own encrypted
   backup (AES-256-GCM; key from PBKDF2-HMAC-SHA256, 210,000 rounds).
 - Passwords for bank statements are kept in the Android keystore-backed secret store, never in plain
   preferences.
@@ -45,4 +49,5 @@ hands, and issues in the third-party services listed in the README.
   and encrypts and authenticates every message (AES-256-GCM with HMAC-SHA256 and replay protection).
 - Updates are downloaded over HTTPS from this repository's releases, and Android refuses any update
   not signed with Monitact's certificate (fingerprint in the README).
-- Release builds are not debuggable.
+- Release builds are not debuggable, and their code is shrunk and renamed.
+- Logos and exchange rates are fetched over HTTPS only.

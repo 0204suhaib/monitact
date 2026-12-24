@@ -87,11 +87,15 @@ No account &nbsp;·&nbsp; No server &nbsp;·&nbsp; No ads &nbsp;·&nbsp; No trac
 
 Needs **Android 8.0 or newer**.
 
+### Optional bank alerts
+
+To import new bank alerts, give Monitact notification access. If Android greys out **Monitact transaction capture** and says it is controlled by a restricted setting, open **Settings > Apps > Monitact > ⋮ > Allow restricted settings** if Android offers it. Then return to **Monitact > More > Bank messages** and turn on notification access. Keep Google Play Protect enabled. You can skip this and still add payments or import statements. [Google’s restricted settings guide](https://support.google.com/android/answer/12623953)
+
 ## Updates
 
-Monitact checks this page **once a day when you open it**. When a new version is out, it offers it
+Monitact checks this page **when you open it, once a day unless you choose otherwise** (every hour, every 6 hours, or only when you ask). When a new version is out, it offers it
 straight away with **Update now** or **Later**; choose Later and it asks again the next time you open
-the app. You can also check yourself from **More → Settings → Check for updates**, or download the new `.apk`
+the app. You can also check yourself from **More → Settings → What's new**, or download the new `.apk`
 from here and install it over the old one. Your data stays either way.
 
 > [!IMPORTANT]
@@ -128,6 +132,8 @@ If it doesn't, don't install the file.
 
 - **Everything stays on your phone.** Your accounts, transactions, people and notes live in
   Monitact's private storage. There is no Monitact account and no Monitact server.
+- **It's encrypted on the phone.** Your records, receipts and photos are locked with a key that never
+  leaves the phone.
 - **Nothing goes to Google Drive.** Monitact switches Android's cloud backup off for its data. To
   move to a new phone, use Monitact's own backup.
 - **Backups are encrypted.** A backup file is locked with a password you choose (AES-256-GCM, with
@@ -149,7 +155,7 @@ balance, account or transaction:
 
 | Service | When | What is sent |
 |---|---|---|
-| GitHub | Once a day when you open the app, or when you tap **Check for updates** | A standard request for this page's latest release |
+| GitHub | When you open the app, once a day unless you choose every hour, every 6 hours or never, or when you tap **Check for updates** | A standard request for this page's latest release |
 | The feedback service (on Cloudflare), which passes it to a private Discord channel only the developer reads | Only when you tap **Send** in **Send feedback** | What you typed and any screenshots you add, the feedback name you pick the first time, a device code (a one-way scramble of the phone's Android ID, so repeat reports can be matched but the ID can't be recovered), plus the app version, Android version and phone model |
 | Yahoo Finance | You hold or look up an investment | The ticker symbol (for example `MSFT`) and dates |
 | Frankfurter (European Central Bank rates) | A payment is in another currency | The two currency codes and the date |
@@ -167,8 +173,7 @@ balance, account or transaction:
 | Permission | Why Monitact asks |
 |---|---|
 | Notifications | Budget and review alerts, new merchants found in bank messages, and update progress. |
-| Notification access *(optional, turned on in Android settings)* | Reads bank alerts from the apps you pick, to add transactions automatically. Nothing else is read. |
-| SMS *(optional, only if you name your bank senders)* | Lists who your texts are from, so you can pick your bank's sender name. It never reads what a text says, and the list never leaves your phone. |
+| Notification access *(optional, turned on in Android settings)* | Checks new notifications from the messaging apps you pick and uses matching bank alerts to add transactions automatically. |
 | Contacts *(optional)* | Shows contact photos for the people you split bills with. |
 | Biometrics | App lock with your fingerprint or face. |
 | Internet | The services listed above. |
